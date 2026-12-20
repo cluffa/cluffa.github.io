@@ -51,5 +51,79 @@
   .skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
   .skills span { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 0.88rem; color: #334155; }
   footer { padding: 32px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
-  footer a { color: var
-...[truncated 3326 chars]
+  footer a { color: var(--accent-dark); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Alex Cluff</h1>
+    <div class="role">Data Analyst</div>
+    <p class="tagline">Data analyst in Richwood, Ohio with a background in banking AML analysis and a B.S. in Statistics &amp; Data Analytics from Ohio State. I build open-source CLI tools, dashboards, and data projects in Python, R, and Julia.</p>
+    <div class="actions">
+      <a class="btn primary" href="resume.pdf">Resume (PDF)</a>
+      <a class="btn" href="https://github.com/cluffa">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/alex-cluff">LinkedIn</a>
+      <a class="btn" href="mailto:alex@cluffa.com">Email</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3><a href="https://github.com/cluffa/garmin-connect-cli">Garmin Connect CLI</a></h3>
+        <p>Command-line access to Garmin Connect: activities, health metrics, structured workouts, calendar events, and race predictions, with a coaching analysis engine for training data.</p>
+        <div class="meta"><span class="tag">Python</span><span class="tag">CLI</span></div>
+        <div class="links"><a href="https://github.com/cluffa/garmin-connect-cli">Code</a></div>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/cluffa/loseit-cli">Lose It! CLI</a></h3>
+        <p>Full food-diary tooling for Lose It! from the terminal: search, log, edit, and summarize meals against daily calorie and macro budgets.</p>
+        <div class="meta"><span class="tag">Python</span><span class="tag">CLI</span></div>
+        <div class="links"><a href="https://github.com/cluffa/loseit-cli">Code</a></div>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/cluffa/pushpress-cli">PushPress CLI</a></h3>
+        <p>Class schedules, reservations, cancellations, and check-ins for PushPress gyms, scriptable from the command line.</p>
+        <div class="meta"><span class="tag">Python</span><span class="tag">CLI</span></div>
+        <div class="links"><a href="https://github.com/cluffa/pushpress-cli">Code</a></div>
+      </div>
+      <div class="card">
+        <h3>SVGPlot.jl</h3>
+        <p>A Julia package for building SVG graphics programmatically — elements, groups, and text composed in code and rendered to standalone SVG files.</p>
+        <div class="meta"><span class="tag">Julia</span><span class="tag">Visualization</span></div>
+      </div>
+      <div class="card">
+        <h3><a href="https://cluffa.shinyapps.io/Weight-Loss-Trends">Weight Loss Trends</a></h3>
+        <p>Interactive Shiny dashboard tracking weight-loss trends over time, with smoothing and goal pacing.</p>
+        <div class="meta"><span class="tag">R</span><span class="tag">Shiny</span></div>
+        <div class="links"><a href="https://cluffa.shinyapps.io/Weight-Loss-Trends">Live app</a></div>
+      </div>
+      <div class="card">
+        <h3><a href="https://cluffa.shinyapps.io/IWF-Data-Explorer">Weightlifting Results Dashboard</a></h3>
+        <p>Shiny explorer for International Weightlifting Federation competition results — filter athletes, events, and medal outcomes across championships.</p>
+        <div class="meta"><span class="tag">R</span><span class="tag">Shiny</span></div>
+        <div class="links"><a href="https://cluffa.shinyapps.io/IWF-Data-Explorer">Live app</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>Python</span><span>SQL</span><span>R</span><span>Julia</span><span>Excel</span>
+      <span>Statistics</span><span>Data Visualization</span><span>Time Series</span><span>Machine Learning</span>
+      <span>Tableau</span><span>Power BI</span><span>Shiny</span><span>Plotly</span>
+      <span>Git &amp; GitHub</span><span>Docker</span><span>Linux</span><span>CI/CD</span>
+      <span>AML / CDD / EDD</span><span>SAR Filing</span><span>LexisNexis</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>Alex Cluff · Richwood, Ohio · <a href="mailto:alex@cluffa.com">alex@cluffa.com</a> · <a href="https://github.com/cluffa">github.com/cluffa</a></p>
+  </footer>
+</div>
+</body>
+</html>
